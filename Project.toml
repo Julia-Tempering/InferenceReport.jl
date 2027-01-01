@@ -1,7 +1,7 @@
 name = "InferenceReport"
 uuid = "e5554034-be14-491c-aa1c-9e5f4a9f7142"
-authors = ["Alexandre Bouchard-Côté <bouchard@stat.ubc.ca>, Miguel Biron-Lattes, William Thompson, Lucas Wong"]
 version = "0.1.2"
+authors = ["Alexandre Bouchard-Côté <bouchard@stat.ubc.ca>, Miguel Biron-Lattes, William Thompson, Lucas Wong"]
 
 [deps]
 AlgebraOfGraphics = "cbdf2221-f076-402e-a563-3d30da359d67"
@@ -39,7 +39,7 @@ JSON = "0.21"
 MCMCChains = "6, 7"
 MCMCDiagnosticTools = "0.3"
 MPIPreferences = "0.1"
-PairPlots = "2, 3"
+PairPlots = "2, 3, 4"
 Pigeons = "0.4, 0.5"
 PrettyTables = "2"
 Statistics = "1"
